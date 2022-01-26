@@ -54,3 +54,5 @@ There are a lot of specific settings to consider for your slider, which are disc
 
 Most of the time you'll want to print your tactile diagram on paper. We discuss paper types and attachment mechanisms on the [tactile-diagram-paper](tactile-diagram-paper) page. 
 
+![Photo of the final print](https://raw.githubusercontent.com/tactile-graphics/guides/main/3d-printing/walkthrough-resources/slide-rev5.png)
+
