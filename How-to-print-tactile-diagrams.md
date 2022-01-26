@@ -41,7 +41,7 @@ There are a few methods available for this as well:
 
 ![A 3d model of the slide](https://raw.githubusercontent.com/tactile-graphics/guides/main/3d-printing/walkthrough-resources/slide-rev4.png)
 
-#Step 4: Print it!
+# Step 4: Print it!
 
 Once you have the 3d model (usually in the form of an STL file) you can print it! To print the 3d model you need a 3d printer. We've tested a few 3d printers, which are discussed on the [3d-printers](3d-printers) page. 
 
