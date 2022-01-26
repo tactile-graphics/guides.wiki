@@ -12,6 +12,7 @@ Recommended settings:
 | Extruder Temp  | 230c  |
 | Bed Temp | 80c | 
 | Print Speed | 50mm/s | 
+| Print Thin Lines | Yes | 
 | Enable Retraction | Yes | 
 | Retraction Distance | 6.5mm | 
 | Z-Hop When Retracted | Yes | 
