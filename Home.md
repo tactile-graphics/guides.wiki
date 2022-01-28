@@ -4,6 +4,7 @@ Welcome to the tactile graphics wiki! If you're looking for instructions on how 
 
 * [How to print tactile diagrams](how-to-print-tactile-diagrams)
 * [Simulink model to 3d printed tactile diagram](https://github.com/tactile-graphics/3d-printing-tools/blob/main/doc/examples/simulink/print-from-simulink-example.md)
+* [PDF to 3d printed tactile diagram](https://github.com/tactile-graphics/3d-printing-tools/blob/main/doc/examples/pdf/print-from-pdf.md)
 
 # Tips and Tricks
 
