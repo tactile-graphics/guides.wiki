@@ -17,3 +17,19 @@ Recommended settings:
 | Retraction Distance | 6.5mm | 
 | Z-Hop When Retracted | Yes | 
 | Z-Hop Distance | 1mm |
+
+# Ultimaker S5
+
+The [Ultimaker S5](https://ultimaker.com/3d-printers/ultimaker-s5) is a "pro-sumer" 3D printer. It is by no means necessary to 3D print tactile graphics. Some of the slicer settings, such as the unheated bed and faster print speed are made possible by the printers construction (namely its enclosure) so if you are working with a printer closer to the creality it is recommended to begin with the settings above. Please also refer to the [printing tips section of the wiki](https://github.com/tactile-graphics/3d-printing-tools/blob/main/doc/printing-tips.md) for more information on slicer settings and dialing them in for optimal tactile graphic generation.
+| Setting  | Value |
+| ------------- | ------------- |
+| Filament Type  | PLA  |
+| Extruder Temp  | 190c  |
+| Bed Temp | 0c | 
+| Print Speed | 60mm/s | 
+| Print Thin Lines | Yes | 
+| Enable Retraction | Yes | 
+| Retraction Distance | 6.5mm |
+| Retraction Speed| 35mm/s |  
+| Z-Hop When Retracted | Yes | 
+| Z-Hop Distance | 1mm |
