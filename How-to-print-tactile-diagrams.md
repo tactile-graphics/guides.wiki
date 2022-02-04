@@ -36,7 +36,8 @@ The result is a graphic that is in black and white, with braille text:
 
 There are a few methods available for this as well:
 
-* Use an online converter tool (TODO: add link) 
+* Use an online converter tool: [png to stl](https://anyconv.com/png-to-stl-converter/) or [svg to stl](https://svg2stl.com/)
+  * Note this may or may not yield acceptable results as well the model scale will need to be adjusted in your slicer
 * Use a script to convert an image to a 3d model (an example is available [here](https://github.com/tactile-graphics/3d-printing-tools/blob/main/doc/examples/simulink/print-from-simulink-example.md))
 
 ![A 3d model of the slide](https://raw.githubusercontent.com/tactile-graphics/guides/main/3d-printing/walkthrough-resources/slide-rev4.png)
