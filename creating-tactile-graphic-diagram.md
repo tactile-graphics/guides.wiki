@@ -27,13 +27,13 @@ The [Braille Authority of North America](http://www.brailleauthority.org/tg/) pu
 * Facing pages should be used to allow a reader to see both key and graphic when they do not fit on the same page.
 * Keep keys the same size for texture keys, **BANA recommends 1/2" (12.5mm) * 1" (25mm)**
 
-## Size
+## Sizes
 Considerations of size while important are more guidelines instead of set and fast rules. Design choices should always be made with the braille reader and their feedback in mind.
 
 ### Graphic Size
 * According to BANA standard 3.4.2 the maximum width and length of a tactile graphic is 40 cells by 25 cells on 11 by 11.5" paper given adjacent cells are .092" cell to cell horizontally and .245" vertically the max dimensions are 9.8" by 10" for 11"*11.5". Given most printers do not have a bed size large enough to support that large of graphic, we suggest maintaining a margin of 1" and 1.5" around the width and height of the graphic.
 
-### Element Size
+### Element Sizes
 * Areas should be a minimum size of 1/4 square inch (6mm)
 * Lines should be a minimum of 1/2" in length (1.25mm)
 * Dashed lines, each dash should be 1/4"-3/8" (6mm-10mm) long and separated by spaces approximately half the length of the dash
