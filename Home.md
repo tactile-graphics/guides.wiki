@@ -16,7 +16,8 @@ Welcome to the tactile graphics wiki! If you're looking for instructions on how 
 
 ## Tactile Graphics Standards
 
-* TODO 
+* [BANA standards for tactile graphic](http://www.brailleauthority.org/tg/web-manual/index.html) see [Best practices for creating a tactile-graphic diagram](https://github.com/tactile-graphics/guides/wiki/creating-tactile-graphic-diagram) under the Tips and Tricks section of the wiki for an indepth discussion and distillation of the aforementioned.
+* [BANA standards for braille sizing and spacing](http://www.brailleauthority.org/sizespacingofbraille/) 
 
 ## Printing Tools
 
