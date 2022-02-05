@@ -20,6 +20,7 @@ Welcome to the tactile graphics wiki! If you're looking for instructions on how 
 * [BANA standards for braille sizing and spacing](http://www.brailleauthority.org/sizespacingofbraille/) 
 
 ## Printing Tools
+* TODO: List other resources (e.g., organizations, examples, guides) here. 
 
 # Background information
 
@@ -39,6 +40,15 @@ Preliminary testing has also demonstrated that 3D printed tactile graphics have 
 * Determine design parameters and best practices for 3D printed tactile graphics. 
 * Explore and collect feedback on pros and cons of 3D printed tactile graphic generation in comparison to current most used methods (swell paper and embossed tactile graphics)
 
+## About Us
+Chris Correll - assistive technology teacher at Texas School for the Blind and Visually Impaired, maker [@correll_design](https://www.instagram.com/correlldesign/), and [electrical engineer](https://github.com/funkonaut)
 
-* TODO: List other resources (e.g., organizations, examples, guides) here. 
-* [About us](about-us) 
+Tyler Smith
+
+Jim Allan
+
+Todd Carpenter
+
+Craig E Moore
+
+Sue O'Brien
