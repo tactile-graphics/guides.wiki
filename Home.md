@@ -9,8 +9,8 @@ Welcome to the tactile graphics wiki! If you're looking for instructions on how 
 # Tips and Tricks
 
 * [Printing Tips](https://github.com/tactile-graphics/3d-printing-tools/blob/main/doc/printing-tips.md)
-* [Best practices for creating a tactile-graphic diagram](creating-tactile-graphic-diagram)
-* [Adding Braille manually to tactile graphics](manual-braille)
+* [Best practices for creating a tactile-graphic diagram](https://github.com/tactile-graphics/guides/wiki/Design-Considerations)
+* [Adding Braille manually to tactile graphics](https://github.com/tactile-graphics/guides/wiki/manual-braille)
 
 # Resources
 
