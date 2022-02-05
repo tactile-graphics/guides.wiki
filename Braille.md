@@ -6,7 +6,7 @@ This page hosts information on adding Braille to 3D printed tactile graphics.
 ## Braille Fonts 
 
 
-# Manually Adding Braille to 3D Printed Tactile Graphics
+# Manually Adding Braille
 3D printing braille can be difficult to get right, especially when printing smaller sized braille consistant with [BANA size standards](http://www.brailleauthority.org/sizespacingofbraille/). For that reason, we have explored combining the 3D printing method with more traditional methods of braille production. This is still in experimentation and we may find that it becomes obsolete once more universal settings for 3D printing braille and a 3D printable braille font is developed.
 
 ## Braille Labels
