@@ -49,7 +49,7 @@ Once you have the 3d model (usually in the form of an STL file) you can print it
 ## Slice the model
 
 Use a slicer like Cura to generate set of printer-specific instructions for assembling your tactile diagram. 
-There are a lot of specific settings to consider for your slider, which are discussed in the [3d-printer-settings](3d-printer-settings) page.
+There are a lot of specific settings to consider for your slider, which are discussed in the [3d-printer-settings](3d-printer-settings) and the [printing tips](https://github.com/tactile-graphics/3d-printing-tools/blob/main/doc/printing-tips.md) pages.
 
 ## Print the model
 
