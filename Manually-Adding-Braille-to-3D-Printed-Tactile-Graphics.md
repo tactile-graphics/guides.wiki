@@ -14,4 +14,4 @@ A slate and stylus can add braille to a 3D print. It can even emboss on .2mm lay
 
 ## Braille Typewriter
 ![A tactile graphic loaded into a Perkins Brailler](https://github.com/tactile-graphics/guides/blob/main/3d-printing/trials/manual_brailling_on_tgs/perkins_test.JPEG)
-A braille type writer or brailler can accept 3D printed .2mm layer thick tactile graphics. The paper does become curled after use in the braille writer but in intial trials the PLA has adhered to the card stock. The brailler typewriter can also emboss on .2mm layer thick PLA though the keys need to be pressed with force.
+A braille type writer or brailler can accept 3D printed .2mm layer thick tactile graphics. The paper does become curled after use in the braille writer but in initial trials the PLA has adhered to the card stock. The brailler typewriter can also emboss on .2mm layer thick PLA though the keys need to be pressed with force.
