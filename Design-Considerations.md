@@ -1,7 +1,5 @@
 The [Braille Authority of North America](http://www.brailleauthority.org/tg/) publishes [Guidelines and Standards for Tactile Graphics](http://www.brailleauthority.org/tg/web-manual/index.html). While these guidelines are important, some of them are not directly applicable or possible with the use of a 3D printer. Below is a discussion of best practices and considerations for tactile graphic generation using a 3D printer based upon the aforementioned guides and standards document. *This is by no mean a comprehensive document, and we encourage users to read the BANA standards* 
 
-# Design Considerations
-
 ## Keep It Simple!
 * Tactile graphics do not have to be an exact reproduction. 
   * Print graphics should be modified *as long as the original intent is not changed.*
