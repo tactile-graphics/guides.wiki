@@ -1,7 +1,7 @@
 # 3D Printing Braille
 This page hosts information on adding Braille to 3D printed tactile graphics. 
 
-## Slicer Settings
+## Slicer Settings to Consider for Legibility
 
 ## Braille Fonts 
 
