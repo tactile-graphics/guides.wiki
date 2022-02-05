@@ -6,4 +6,5 @@ Photo paper seems to work well with 3d printers that have a heated bed but no en
 
 # Cardstock
 
-TODO
+110lb cardstock cream.
+90lb cardstock black.
