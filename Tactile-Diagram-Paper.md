@@ -1,4 +1,4 @@
-This page describes various paper types we have tried for making tactile diagrams. 
+This page describes various paper types we have tried for making tactile diagrams. Make sure to adjust the z-offset to account for thicker paper. See [printer tips](https://github.com/tactile-graphics/3d-printing-tools/blob/main/doc/printing-tips.md) for more information on ideal z-offset values. 
 
 # Photo Paper
 
