@@ -43,7 +43,7 @@ Preliminary testing has also demonstrated that 3D printed tactile graphics have 
 ## About Us
 Chris Correll - assistive technology teacher at Texas School for the Blind and Visually Impaired, maker [@correll_design](https://www.instagram.com/correlldesign/), and [electrical engineer](https://github.com/funkonaut)
 
-Tyler Smith
+Tyler Smith - research scientist at [Adventium Labs](https://www.adventiumlabs.com/team-member/tyler-d-smith), author, snowboarder, and mountain biker. Github @smithdtyler. 
 
 Jim Allan
 
