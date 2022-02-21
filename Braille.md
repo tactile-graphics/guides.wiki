@@ -16,8 +16,7 @@ This page hosts information on adding Braille to 3D printed tactile graphics.
 | Center to Center | 3.09mm-3.26mm  |
 | Dot Diameter | 1.235mm-1.305mm  |
 | Dot Height (z-axis) | .2mm  |
-| Center to center of corresponding dots in
-adjacent cells | 8.03mm-8.48mm  |
+| Center to center of corresponding dots in adjacent cells | 8.03mm-8.48mm  |
 
 
 
