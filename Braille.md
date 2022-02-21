@@ -4,6 +4,7 @@ This page hosts information on adding Braille to 3D printed tactile graphics.
 ## Slicer Settings to Consider for Legibility
 
 ## Braille Fonts 
+![3D printed braille trial](https://github.com/tactile-graphics/guides/blob/main/3d-printing/trials/22_2_15_trials/trial4.JPEG)
 
 ### [Kiama Braille](https://github.com/tactile-graphics/3d-printing-tools/tree/main/braille_fonts)
 35-37 point font, with 37 point being preferred by most braille readers who have provided feedback.
