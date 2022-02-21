@@ -5,6 +5,21 @@ This page hosts information on adding Braille to 3D printed tactile graphics.
 
 ## Braille Fonts 
 
+### [Kiama Braille](https://github.com/tactile-graphics/3d-printing-tools/tree/main/braille_fonts)
+35-37 point font, with 37 point being preferred by most braille readers who have provided feedback.
+
+#### 35-37pt font dimensions (design) for Kiama Braille
+| Dimension  | Value |
+| ------------- | ------------- |
+| Character Height | 7.41mm-7.83mm  |
+| Character Width | 4.32mm-4.57mm  |
+| Center to Center | 3.09mm-3.26mm  |
+| Dot Diameter | 1.235mm-1.305mm  |
+| Dot Height (z-axis) | .2mm  |
+| Center to center of corresponding dots in
+adjacent cells | 8.03mm-8.48mm  |
+
+
 
 # Manually Adding Braille
 3D printing braille can be difficult to get right, especially when printing smaller sized braille consistant with [BANA size standards](http://www.brailleauthority.org/sizespacingofbraille/). For that reason, we have explored combining the 3D printing method with more traditional methods of braille production. This is still in experimentation and we may find that it becomes obsolete once more universal settings for 3D printing braille and a 3D printable braille font is developed.
