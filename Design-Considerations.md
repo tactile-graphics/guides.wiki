@@ -46,5 +46,9 @@ Considerations of size while important are more guidelines instead of set and fa
 * Labels, placed a 1/8" (3mm) - 1/4" (6mm) from other components. Or have a lead line
 * Labels, have a 1/8" (3mm) margin in an area texture
 
-## Braille Size
+## Braille Size and font
 The BANA document for [braille sizing considerations for embossed documents and signage](http://www.brailleauthority.org/sizespacingofbraille/sizespacingofbraille.pdf) gives a good idea of minimum and maximum dimensions for braille on tactile graphics. Due to the resolution of 3D printed braille it may not be achievable using a 3D printer, that said larger braille than the maximum dimension cited by BANA has proven to be tactually legible in trials.
+
+We have found that the public domain [Braille Kiama font](https://github.com/tactile-graphics/3d-printing-tools/tree/main/braille_fonts) works well for 3D printing. The dot sizes are smaller than other braille font sizes and allow for more variation in spreading with different nozzles and slicer settings on different 3D printers.
+
+Currently, the 35-37pt font sizes (design actual 3D printed sizes may vary) are recommended for achieving readable results with the Braille Kiama font. Anything smaller is illegible and difficult to print and anything too much larger is more difficult to accurately and efficiently read. For a more in depth and detailed discussion of dimensions, please see the [Braille page of the wiki](https://github.com/tactile-graphics/guides/wiki/Braille)
