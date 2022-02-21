@@ -29,7 +29,7 @@ This page hosts information on adding Braille to 3D printed tactile graphics.
 [Braille labels](https://www.aph.org/product/braillable-labels-pin-fed-label-sheets-8-5-x-11-inches-30-continuous-sheets/) are a great alternative to 3D printing braille. They are fast and easy. They do incur an additional cost but can be especially helpful if one has access to an embosser to make an associated key. They can be trimmed with scissors to size to omit printed information and tactile graphic makers do not need to be proficient in braille to use them. 
 
 ## Slate and Stylus
-![A slate and stylus for hand braille embossing](https://github.com/tactile-graphics/guides/blob/main/3d-printing/trials/manual_brailling_on_tgs/Slate_and_stylus_3.jpg)
+![A slate and stylus for hand braille embossing](https://github.com/tactile-graphics/guides/blob/main/3d-printing/trials/manual_brailling_on_tgs/Slate_and_Stylus_3.jpg)
 
 A slate and stylus can add braille to a 3D print. It can even emboss on .2mm layer thin PLA as well as seen in the graphic below. The slate and stylus requires a user to know braille to use it. The slate will also leave holes where it clamps down on the graphic which is visually unappealing but does not affect tactile legibility. The method can be cumbersome as well as it usually requires multiple placements of the slate and proper alignment can be difficult to achieve.
 
