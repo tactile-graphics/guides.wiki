@@ -1,8 +1,6 @@
 # 3D Printing Braille
 This page hosts information on adding Braille to 3D printed tactile graphics. 
 
-## Slicer Settings to Consider for Legibility
-
 ## Braille Fonts 
 ![3D printed braille trial](https://github.com/tactile-graphics/guides/blob/main/3d-printing/trials/22_2_15_trials/trial4.JPEG)
 
