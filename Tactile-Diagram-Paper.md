@@ -11,4 +11,4 @@ Photo paper seems to work well with 3d printers that have a heated bed but no en
 
 # Printer Paper
 
-Printer paper works for braille and small graphics. Larger graphics and filled shapes will cause the paper to warp due to the shrinkage of the plastic as it cools. Printer paper seems to maintain its shape relatively well with 3D printed braille.
+Printer paper works for braille and small graphics. Larger graphics and filled shapes will cause the paper to warp due to the shrinkage of the plastic as it cools. Printer paper seems to maintain its shape relatively well when graphics only contain 3D printed braille.
