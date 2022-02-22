@@ -47,7 +47,7 @@ Chris Correll - assistive technology teacher at Texas School for the Blind and V
 
 Tyler Smith - research scientist at [Adventium Labs](https://www.adventiumlabs.com/team-member/tyler-d-smith), [author](https://www.smithdtyler.com/), snowboarder, and mountain biker. Github [smithdtyler](https://github.com/smithdtyler). 
 
-Jim Allan
+Jim Allan - Accessibility Coordinator, former teacher, Space Camp (SCIVIS) attender (25+ years), tinkerer.
 
 Todd Carpenter
 
