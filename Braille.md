@@ -7,20 +7,19 @@ This page hosts information on adding Braille to 3D printed tactile graphics.
 ### [Kiama Braille](https://github.com/tactile-graphics/3d-printing-tools/tree/main/braille_fonts)
 35-37 point font, with 37 point being preferred by most braille readers who have provided feedback.
 
-#### 35-37pt font dimensions (design) for Kiama Braille
+#### 35-37pt font dimensions (design) for Kiama Braille 
 | Dimension  | Value |
 | ------------- | ------------- |
 | Character Height | 7.41mm-7.83mm  |
 | Character Width | 4.32mm-4.57mm  |
 | Center to Center | 3.09mm-3.26mm  |
 | Dot Diameter | 1.235mm-1.305mm  |
-| Dot Height (z-axis) | .2mm  |
+| Dot Height (z-axis) | .2mm * |
 | Center to center of corresponding dots in adjacent cells | 8.03mm-8.48mm  |
-
-
+* Standard braille dot height is 0.5 mm. On a 3d printer, this height is produced by 3 layers (passes) of filament producing something akin to a stack of pancakes. The stack has hard edges that snag the finger pad when reading. This slows reading and comprehension. Using 0.2 mm height requires only 1 layer, does not snag the finger pad. Testing with braille readers shows it is comfortable to read.
 
 # Manually Adding Braille
-3D printing braille can be difficult to get right, especially when printing smaller sized braille consistant with [BANA size standards](http://www.brailleauthority.org/sizespacingofbraille/). For that reason, we have explored combining the 3D printing method with more traditional methods of braille production. This is still in experimentation and we may find that it becomes obsolete once more universal settings for 3D printing braille and a 3D printable braille font is developed.
+3D printing braille can be difficult to get right, especially when printing smaller sized braille consistent with [BANA size standards](http://www.brailleauthority.org/sizespacingofbraille/). For that reason, we have explored combining the 3D printing method with more traditional methods of braille production. This is still in experimentation and we may find that it becomes obsolete once more universal settings for 3D printing braille and a 3D printable braille font is developed.
 
 ## Braille Labels
 ![A tactile graphic with peel and stick braille labels cut to size](https://github.com/tactile-graphics/guides/blob/main/3d-printing/trials/manual_brailling_on_tgs/braille_labels.JPEG)
