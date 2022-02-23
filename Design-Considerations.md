@@ -46,6 +46,25 @@ Considerations of size while important are more guidelines instead of set and fa
 * Labels, placed a 1/8" (3mm) - 1/4" (6mm) from other components. Or have a lead line
 * Labels, have a 1/8" (3mm) margin in an area texture
 
+## Line Styles
+BANA provides the following information about line styles. [Here is their graphic of the line styles.](http://www.brailleauthority.org/tg/web-manual/tgmanual.html#appendixF) 
+
+
+| Style | Point Value | Millimeter Value |
+| ------------- | ------------- | ------------- |
+| Axis Line  | 2.5pt  | .88mm  |
+| Grid Line  | 1.0pt  | .35mm  |
+| Measurement Dimension Line | 1.5pt | .53mm  | 
+| Tick Mark | 1.5pt | .53mm  | 
+| Plotted Line 1 | 6pt | 2.12mm  | 
+| Plotted Line 2 | 4pt | 1.41mm  | 
+| Plotted Line 3 | 2pt | .71mm  | 
+| Plotted Line 4 (dashed) | 3pt | 1.06mm  | 
+| Dashed (half dash sized spacing) | 1.5pt | .53mm  |
+| Dashed (half dash sized spacing) | 2.5pt | .88mm  |
+| Dashed (half dash sized spacing) | 3pt | 1.06mm  |
+| Dashed (full dash sized spacing) | 1.5pt | .53mm  |
+
 ## Braille Size and font
 The BANA document for [braille sizing considerations for embossed documents and signage](http://www.brailleauthority.org/sizespacingofbraille/sizespacingofbraille.pdf) gives a good idea of minimum and maximum dimensions for braille on tactile graphics. Due to the resolution of 3D printed braille it may not be achievable using a 3D printer, that said larger braille than the maximum dimension cited by BANA has proven to be tactually legible in trials.
 
