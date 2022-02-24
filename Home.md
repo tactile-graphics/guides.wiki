@@ -1,6 +1,6 @@
-![a 3D printed tactile graphic](https://github.com/tactile-graphics/guides/blob/main/3d-printing/wiki_home_photos/polar.png)
+![a 3D printed tactile graphic](https://github.com/tactile-graphics/guides/blob/main/3d-printing/wiki_photos/polar.png)
 
-Welcome to the tactile graphics wiki! If you're looking for instructions on how to 3d print tactile diagrams, you've come to the right place. This wiki contains research and materials relating to generating single layer 3D prints for blind and VI readers. Feel free to contribute and join our [slack channel](https://tactilegraphicsgroup.slack.com/)!
+Welcome to the tactile graphics wiki! If you're looking for instructions on how to 3d print tactile diagrams, you've come to the right place. This wiki contains research and materials relating to generating single layer 3D prints for blind and VI readers. Feel free to contribute and join our [slack channel](https://tactilegraphicsgroup.slack.com/)! Everything here is licensed open source, even though you are not required to, please include a link or citation to our wiki or GitHub page if you use any of our work and contribute your results back to the project.
 
 # Walk Throughs
 
