@@ -49,7 +49,7 @@ Tyler Smith - research scientist at [Adventium Labs](https://www.adventiumlabs.c
 
 Jim Allan - Accessibility Coordinator, former teacher, Space Camp (SCIVIS) attender (25+ years), tinkerer.
 
-Todd Carpenter
+Todd Carpenter - chief engineer at [Adventium Labs](https://www.adventiumlabs.com/team-member/todd-carpenter), rockets, and [horses](https://www.youtube.com/channel/UCunm6nYY11ny6nKW_GwJrSg)
 
 Craig E Moore
 
