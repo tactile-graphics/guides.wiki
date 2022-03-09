@@ -30,7 +30,20 @@ Considerations of size while important are more guidelines instead of set and fa
 
 ##Line Widths
 
-| Style | Point Value | Millimeter Value || ------------- | ------------- | ------------- || Axis Line  | 2.5pt  | .88mm  || Grid Line  | 1.0pt  | .35mm  || Measurement Dimension Line | 1.5pt | .53mm  | | Tick Mark | 1.5pt | .53mm  | | Plotted Line 1 | 6pt | 2.12mm  | | Plotted Line 2 | 4pt | 1.41mm  | | Plotted Line 3 | 2pt | .71mm  | | Plotted Line 4 (dashed) | 3pt | 1.06mm  | | Dashed (half dash sized spacing) | 1.5pt | .53mm  || Dashed (half dash sized spacing) | 2.5pt | .88mm  || Dashed (half dash sized spacing) | 3pt | 1.06mm  || Dashed (full dash sized spacing) | 1.5pt | .53mm  |
+| Style | Point Value | Millimeter Value |
+| ------------- | ------------- | ------------- |
+| Axis Line  | 2.5pt  | .88mm  |
+| Grid Line  | 1.0pt  | .35mm  |
+| Measurement Dimension Line | 1.5pt | .53mm  |
+| Tick Mark | 1.5pt | .53mm  |
+| Plotted Line 1 | 6pt | 2.12mm  |
+| Plotted Line 2 | 4pt | 1.41mm  | 
+| Plotted Line 3 | 2pt | .71mm  | 
+| Plotted Line 4 (dashed) | 3pt | 1.06mm  | 
+| Dashed (half dash sized spacing) | 1.5pt | .53mm  |
+| Dashed (half dash sized spacing) | 2.5pt | .88mm  |
+| Dashed (half dash sized spacing) | 3pt | 1.06mm  |
+| Dashed (full dash sized spacing) | 1.5pt | .53mm  |
 
 ## Graphic Size
 * According to BANA standard 3.4.2 the maximum width and length of a tactile graphic is 40 cells by 25 cells on 11 by 11.5" paper given adjacent cells are .092" cell to cell horizontally and .245" vertically the max dimensions are 9.8" by 10" for 11"*11.5". Given most printers do not have a bed size large enough to support that large of graphic, we suggest maintaining a margin of 1" and 1.5" around the width and height of the graphic.
