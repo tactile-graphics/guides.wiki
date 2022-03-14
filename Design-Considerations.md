@@ -28,7 +28,7 @@ The [Braille Authority of North America](http://www.brailleauthority.org/tg/) pu
 # Sizes
 Considerations of size while important are more guidelines instead of set and fast rules. Design choices should always be made with the braille reader and their feedback in mind.
 
-##Line Widths
+## Line Widths
 
 | Style | Point Value | Millimeter Value |
 | ------------- | ------------- | ------------- |
