@@ -51,6 +51,8 @@ Jim Allan - Accessibility Coordinator, former teacher, Space Camp (SCIVIS) atten
 
 Todd Carpenter - chief engineer at [Adventium Labs](https://www.adventiumlabs.com/team-member/todd-carpenter), rockets, and [horses](https://www.youtube.com/channel/UCunm6nYY11ny6nKW_GwJrSg)
 
+Wesley Callahan - [3D printer guru](https://www.instagram.com/taprootprinting/)
+
 Craig E Moore
 
 Sue O'Brien
