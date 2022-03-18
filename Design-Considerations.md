@@ -29,6 +29,7 @@ The [Braille Authority of North America](http://www.brailleauthority.org/tg/) pu
 Considerations of size while important are more guidelines instead of set and fast rules. Design choices should always be made with the braille reader and their feedback in mind.
 
 ## Line Widths
+Consider scaling these up 50% (needs more testing...)
 
 | Style | Point Value | Millimeter Value |
 | ------------- | ------------- | ------------- |
@@ -68,4 +69,4 @@ The BANA document for [braille sizing considerations for embossed documents and 
 
 We have found that the public domain [Braille Kiama font](https://github.com/tactile-graphics/3d-printing-tools/tree/main/braille_fonts) works well for 3D printing. The dot sizes are smaller than other braille font sizes and allow for more variation in spreading with different nozzles and slicer settings on different 3D printers.
 
-Currently, the 35-37pt font sizes (design actual 3D printed sizes may vary) are recommended for achieving readable results with the Braille Kiama font. Anything smaller is illegible and difficult to print and anything too much larger is more difficult to accurately and efficiently read. For a more in depth and detailed discussion of dimensions, please see the [Braille page of the wiki](https://github.com/tactile-graphics/guides/wiki/Braille)
+Currently, the 35-37pt font sizes (design actual 3D printed sizes may vary) are recommended for achieving readable results with the Braille Kiama font. This is a 50% increase from the typical embossed/ swell font size which is usually around 24pt. Anything smaller is illegible and difficult to print and anything too much larger is more difficult to accurately and efficiently read. For a more in depth and detailed discussion of dimensions, please see the [Braille page of the wiki](https://github.com/tactile-graphics/guides/wiki/Braille)
